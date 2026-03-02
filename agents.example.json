@@ -1,0 +1,24 @@
+{
+  "global": {
+    "mention_only": true,
+    "channel_only": []
+  },
+  "agents": [
+    {
+      "name": "agent-imigrasi",
+      "discord_token": "YOUR_BOT_TOKEN_1",
+      "agent_url": "https://your-kibana.io/api/agent_builder/a2a/agent-imigrasi",
+      "api_key": "YOUR_API_KEY_1",
+      "mention_only": null,
+      "channel_only": null
+    },
+    {
+      "name": "agent-pajak",
+      "discord_token": "YOUR_BOT_TOKEN_2",
+      "agent_url": "https://your-kibana.io/api/agent_builder/a2a/agent-pajak",
+      "api_key": null,
+      "mention_only": null,
+      "channel_only": ["123456789012345678"]
+    }
+  ]
+}
